@@ -11,9 +11,11 @@
 <img width="426" alt="image" src="https://user-images.githubusercontent.com/74193070/215274919-aeee286d-4cbf-400e-b8f8-61a3188aa2c3.png">
 
 管理ポリシー
+
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/74193070/215274959-463e2d31-dcf8-49f1-b28e-b5bf21b77e6e.png">
 
 インラインポリシー
+
 <img width="423" alt="image" src="https://user-images.githubusercontent.com/74193070/215275101-8f57b066-298a-4469-8615-f0a483c1d883.png">
 
 ポリシーのタイプ
@@ -39,7 +41,8 @@
 2. グループ設計
   - 利用者の洗い出し→グループ分け→各グループに最低限の権限を付与
 
-
+IAMロール ... AWSリソースがほかのAWSリソースにアクセスするときに使用する許可権限
+ロール設計の際は、まずシステム設計からAWSサービス間の連携箇所を特定し、各連携箇所で必要な権限を割り出す、という流れ
 
 - よくわからん単語・課題
   - フェデレイデットユーザー
