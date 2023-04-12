@@ -41,6 +41,18 @@
 2. グループ設計
   - 利用者の洗い出し→グループ分け→各グループに最低限の権限を付与
 
+## AWS Organizations
+
+<img width="439" alt="image" src="https://user-images.githubusercontent.com/74193070/231500525-fc4ac1e6-422f-4471-beaf-0742b22a0d2b.png">
+
+<img width="434" alt="image" src="https://user-images.githubusercontent.com/74193070/231500593-02ccaf6a-6f9d-4783-b92d-705f561cc03e.png">
+
+<img width="438" alt="image" src="https://user-images.githubusercontent.com/74193070/231500792-aedadae1-0371-4a6a-91b7-06ef7f8634ae.png">
+
+<img width="448" alt="image" src="https://user-images.githubusercontent.com/74193070/231501096-fe138342-f303-4904-9e01-33ea7e89b364.png">
+
+<img width="441" alt="image" src="https://user-images.githubusercontent.com/74193070/231501322-9650d49b-2037-47ff-85c7-0d7059f0ca6c.png">
+
 IAMロール ... AWSリソースがほかのAWSリソースにアクセスするときに使用する許可権限
 ロール設計の際は、まずシステム設計からAWSサービス間の連携箇所を特定し、各連携箇所で必要な権限を割り出す、という流れ
 
